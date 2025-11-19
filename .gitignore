@@ -1,0 +1,18 @@
+# Archivos y carpetas binarias y de compilación
+[Bb]in/
+[Oo]bj/
+*.exe
+*.dll
+*.suo
+*.user
+*.pdb
+
+# Directorios de Visual Studio (¡ESTO RESUELVE TU ERROR!)
+.vs/
+.idea/
+
+# Paquetes de NuGet
+packages/
+
+# Archivos de copia de seguridad y usuario
+*.*~
